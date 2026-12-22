@@ -1,5 +1,7 @@
 # Komentár k zákonu č. 442/2004 Z. z. o súkromných veterinárnych lekároch, o Komore veterinárnych lekárov Slovenskej republiky a o zmene a doplnení zákona č. 488/2002 Z. z. o veterinárnej starostlivosti a o zmene niektorých zákonov v znení neskorších predpisov
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 > **Téma:** Zákon č. 442/2004 Z. z. upravuje súkromnú veterinárnu prax ako regulované slobodné povolanie. Určuje, kto smie vykonávať súkromné veterinárne činnosti, za akých podmienok sa veterinárny lekár zapisuje do registra a stáva povinným členom Komory veterinárnych lekárov Slovenskej republiky, aké má práva a povinnosti a ako komora ako samosprávna stavovská organizácia vedie register, vydáva osvedčenia, dohliada na výkon povolania a disciplinárne postihuje svojich členov. Odborný obsah veterinárnych činností a štátny veterinárny dozor upravujú osobitné predpisy, na ktoré zákon odkazuje.
 
 ## O tomto komentári
@@ -33,7 +35,7 @@ Zákon má článkovú štruktúru. Čl. I obsahuje samostatnú úpravu súkromn
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené kontrolným súčtom SHA-256; odkazy v hranatých zátvorkách ([1], [4a] a pod.) sú poznámky pod čiarou zo zdroja. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. Ostatné predpisy sa spomínajú len tak, ako ich uvádza zdroj; keďže niektoré poznámky pod čiarou odkazujú na predpisy v znení k dátumu svojho vloženia, pri aplikácii treba overiť ich aktuálne znenie. **Judikatúra nie je súčasťou tejto verzie** komentára. Fiktívne príklady slúžia len na ilustráciu výkladu.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené kontrolným súčtom SHA-256; odkazy v hranatých zátvorkách ([1], [4a] a pod.) sú poznámky pod čiarou zo zdroja. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. Ostatné predpisy sa spomínajú len tak, ako ich uvádza zdroj; keďže niektoré poznámky pod čiarou odkazujú na predpisy v znení k dátumu svojho vloženia, pri aplikácii treba overiť ich aktuálne znenie. Fiktívne príklady slúžia len na ilustráciu výkladu.
 
 ## Licencia
 

@@ -1,5 +1,7 @@
 # Komentár k zákonu č. 442/2004 Z. z. o súkromných veterinárnych lekároch, o Komore veterinárnych lekárov Slovenskej republiky a o zmene a doplnení zákona č. 488/2002 Z. z. o veterinárnej starostlivosti a o zmene niektorých zákonov v znení neskorších predpisov
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 Odborný komentár k slovenskému zákonu o súkromných veterinárnych lekároch a o Komore veterinárnych lekárov Slovenskej republiky — **31 jednotiek** (§ 1 – § 25 Čl. I vrátane § 23a a § 23b, Čl. III a prílohy č. 1 – 3) v **3 kapitolách**, s doslovným znením a vecným výkladom každého ustanovenia.
 
 Zákon je stavovským predpisom veterinárnej profesie. Upravuje podmienky výkonu súkromných veterinárnych činností (spôsobilosť na právne úkony, odborná spôsobilosť, bezúhonnosť, sľub, štátne občianstvo, nezlučiteľnosť so zamestnaním), register súkromných veterinárnych lekárov, zápis, odmietnutie zápisu, osvedčenie, vyčiarknutie a pozastavenie registrácie, práva a povinnosti súkromných veterinárnych lekárov vrátane obmedzenia práva odmietnuť prvú pomoc, postavenie, úlohy, hospodárenie a orgány Komory veterinárnych lekárov Slovenskej republiky (snem, prezídium, dozorná komisia, disciplinárna komisia, regionálne komory), disciplinárne opatrenia a disciplinárne konanie, dočasné a príležitostné poskytovanie služieb lekármi z iných členských štátov a uznávanie dokladov o vzdelaní veterinárnych lekárov podľa únijných pravidiel.
@@ -16,7 +18,7 @@ Pozri [INDEX.md](INDEX.md) — prehľad kapitol podľa systematiky zákona. Podr
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (znenie účinné od 28. 1. 2022) a overené kontrolným súčtom SHA-256. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. **Judikatúra nie je súčasťou tejto verzie** komentára.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (znenie účinné od 28. 1. 2022) a overené kontrolným súčtom SHA-256. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou.
 
 ## Licencia
 

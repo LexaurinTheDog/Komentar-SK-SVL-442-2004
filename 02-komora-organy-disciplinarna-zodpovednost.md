@@ -152,6 +152,11 @@ Príklad: Snem zvolaný na december nie je ani po prerušení podľa § 16 ods. 
 >
 > e) zásady etiky súkromného veterinárneho lekára.
 
+**Judikatúra (z miestnych zdrojov) — § 15**
+
+- <a name="jud-sk-174874"></a>*NS SR* [5Sžo/142/2015](https://www.nsud.sk/data/att/27b/589662.19e607.pdf#page=5) — 2016-10-25, PDF, s. 5 · [karta rozhodnutia](judikatura/NS-SR-5Sžo-142-2015.md)
+  > „V predmetnej veci je potrebné vychádzať z účelu ustanovenia § 15 ods. 3 zákona č. 442/2004 Z.z., ktorým je poskytnúť komore priestor na to, aby si sama upravila otázky týkajúce sa organizácie a volieb jednotlivých orgánov tak, aby bola zachovaná ich funkčnosť.“
+
 *Poznámka pod čiarou:* [10] Zákon č. 283/2002 Z. z. o cestovných náhradách.
 
 Ustanovenie vymedzuje organizačnú štruktúru komory. Odsek 1 vymenúva štyri orgány: snem (§ 16), prezídium (§ 17), dozornú komisiu (§ 18) a disciplinárnu komisiu (§ 19). Výpočet je taxatívny – vnútornými predpismi nemožno zriadiť ďalší orgán so zákonnými právomocami; regionálne komory majú vlastné orgány podľa § 20. Disciplinárne senáty (§ 19 ods. 2, § 22 ods. 1) nie sú samostatným orgánom, ale rozhodovacím útvarom disciplinárnej komisie.
