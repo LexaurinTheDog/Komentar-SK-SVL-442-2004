@@ -292,6 +292,13 @@ Odsek 3 ukladá povinnosť mať technické vybavenie podľa druhu činnosti a sp
 
 Príklad: Lekár ošetrí psa a nevedie o zákroku žiadny záznam. Pri prešetrovaní sťažnosti majiteľa dozorná komisia požiada o dokumentáciu [písm. m)]; lekár ju nemá. Ide o porušenie písm. c) a m), za ktoré môže disciplinárny senát uložiť opatrenie podľa § 21 ods. 2.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Stk/2/2025](https://obcan.justice.sk/content/public/item/8839121c-7591-4dea-9907-2c69b6856822) — 22. 8. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Stk-2-2025.md)
+  > „Povinnosť vykonávať súkromnú veterinárnu činnosť odborne, v súlade so zásadami etiky, ktoré vydá komora, vyplýva priamo zo zákona č. 442/2004 Z. z.“
+  >
+  > „Kasačný súd považuje za vhodné nad rámec dodať, že prípadná absencia záznamu o realizácii poučenia a informovaného súhlasu objednávateľa v evidencii o vykonávaní súkromných veterinárnych činností veterinárneho lekára, bez ďalšieho nepreukazuje, že poučenie nebolo vykonané, resp. informovaný súhlas nebol daný/odvolaný. V prípade absencie záznamu v evidencii, možno vo všeobecnosti vyvodzovať administratívnu zodpovednosť len za porušenie povinnosti viesť evidenciu o vykonávaní súkromných veterinárnych činností podľa § 9 ods. 2 písm. c) zákona č. 442/2004 Z. z. v spojení s § 9 a § 12 druhej časti Etického a profesného poriadku Stanov KVL SR.“
+
 ### § 10
 
 **Znenie predpisu:**

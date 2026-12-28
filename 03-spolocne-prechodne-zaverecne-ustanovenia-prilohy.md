@@ -66,6 +66,13 @@ Odsek 7 ukladá veterinárnym lekárom – občanom iného členského štátu a
 
 Príklad: Rakúsky veterinárny lekár má počas troch týždňov v lete asistovať pri chirurgických zákrokoch na farme na západnom Slovensku. Pred začatím predloží komore oznámenie podľa odseku 5 a vyhlásenie o poistení podľa odseku 8 s prílohami podľa odseku 9. Ak by svoju činnosť neskôr rozšíril na pravidelné ordinovanie každý týždeň, komora ho podľa odseku 6 vyzve požiadať o registráciu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Stk/2/2025](https://obcan.justice.sk/content/public/item/8839121c-7591-4dea-9907-2c69b6856822) — 22. 8. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Stk-2-2025.md)
+  > „Na základe uvedených ustanovení právnych predpisov, nie je možné odoprieť disciplinárne obvinenému právo nielen predkladať, ale ani navrhovať dôkazy podľa § 33 ods. 1 Správneho poriadku v spojení s § 23 ods. 1 zákona č. 442/2004 Z. z.“
+  >
+  > „Je v tejto súvislosti irelevantné znenie Stanov KVL SR, ako vnútorného predpisu komory, ktorý v ustanovení § 1 piatej časti Disciplinárneho poriadku KVL SR, zakotvuje právo disciplinárne obvineného len dôkazy predkladať, nie navrhovať.“
+
 ### § 23a
 
 **Znenie predpisu:**

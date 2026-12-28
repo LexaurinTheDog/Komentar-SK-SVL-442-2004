@@ -90,6 +90,11 @@ Prvým je verejnoprávna regulácia prístupu k povolaniu: komora vydáva osved�
 
 Piaty okruh zahŕňa poradné a reprezentatívne funkcie: vyjadrovanie sa k podmienkam výkonu činností [písm. a)], stanoviská k odborným problémom, výskumu a školstvu [písm. f)], návrhy opatrení vo vzdelávaní [písm. g)], ochrana stavovských, sociálnych a hospodárskych záujmov členov [písm. h)], zvyšovanie odbornej úrovne [písm. i)] a účasť na príprave všeobecne záväzných predpisov [písm. o)]. Odsek 2 dopĺňa služby pre členov – poradenstvo a konzultácie aj pre osoby, ktoré o výkon činnosti len uvažujú [písm. b)], starostlivosť o odbornú spôsobilosť a ďalšie vzdelávanie [písm. c) a h)], podporné fondy a príspevky na doškoľovanie [písm. d) a e)], sprostredkovanie zastupovania pred súdmi a orgánmi verejnej správy [písm. f), zrkadlovo § 9 ods. 1 písm. f)], riešenie podnetov členov [písm. g)] a medzinárodnú spoluprácu [písm. i)]. Fakultatívna povaha niektorých činností („môže“) ponecháva ich využitie na rozhodnutí snemu [napr. príspevky do podporného fondu podľa § 16 ods. 4 písm. g)].
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Sžo/284/2015](https://obcan.justice.sk/content/public/item/63c5f955-e565-4e98-9cbf-e575fd9a4866) — 26. 4. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžo-284-2015.md)
+  > „Procesná úprava disciplinárneho konania je upravená jednak v zákone č. 442/2004 Z.z. v ustanoveniach § 19 - 22. Ustanovenia zákona č. 442/2004 Z.z. však podrobnejšiu úpravu disciplinárneho konania a vydania správneho rozhodnutia, ktorým sa ukladá disciplinárne opatrenie, neupravujú. V ustanovení § 19 je upravený inštitút disciplinárnej komisie, v § 21 disciplinárneho opatrenia a v § 22 je stručne vymedzené disciplinárne konanie. Podrobnejšia úprava disciplinárneho konania je upravená v Stanovách Komory veterinárnych lekárov SR, vydané na základe § 12 ods. 1 písm. d/ zákona č. 442/2004 Z.z. a to konkrétne v Disciplinárnom poriadku.“
+
 ### § 13
 
 **Znenie predpisu:**
@@ -152,11 +157,6 @@ Príklad: Snem zvolaný na december nie je ani po prerušení podľa § 16 ods. 
 >
 > e) zásady etiky súkromného veterinárneho lekára.
 
-**Judikatúra (z miestnych zdrojov) — § 15**
-
-- <a name="jud-sk-174874"></a>*NS SR* [5Sžo/142/2015](https://www.nsud.sk/data/att/27b/589662.19e607.pdf#page=5) — 2016-10-25, PDF, s. 5 · [karta rozhodnutia](judikatura/NS-SR-5Sžo-142-2015.md)
-  > „V predmetnej veci je potrebné vychádzať z účelu ustanovenia § 15 ods. 3 zákona č. 442/2004 Z.z., ktorým je poskytnúť komore priestor na to, aby si sama upravila otázky týkajúce sa organizácie a volieb jednotlivých orgánov tak, aby bola zachovaná ich funkčnosť.“
-
 *Poznámka pod čiarou:* [10] Zákon č. 283/2002 Z. z. o cestovných náhradách.
 
 Ustanovenie vymedzuje organizačnú štruktúru komory. Odsek 1 vymenúva štyri orgány: snem (§ 16), prezídium (§ 17), dozornú komisiu (§ 18) a disciplinárnu komisiu (§ 19). Výpočet je taxatívny – vnútornými predpismi nemožno zriadiť ďalší orgán so zákonnými právomocami; regionálne komory majú vlastné orgány podľa § 20. Disciplinárne senáty (§ 19 ods. 2, § 22 ods. 1) nie sú samostatným orgánom, ale rozhodovacím útvarom disciplinárnej komisie.
@@ -164,6 +164,13 @@ Ustanovenie vymedzuje organizačnú štruktúru komory. Odsek 1 vymenúva štyri
 Odsek 2 ustanovuje, že funkcie v orgánoch komory sú čestné. Členom orgánov patrí len náhrada preukázaných výdavkov podľa predpisu o cestovných náhradách (poznámka [10]) a náhrada za stratu času, ktorej výšku určuje snem [porov. § 16 ods. 4 písm. h), podľa ktorého ju snem môže delegovať na prezídium]. Čestná povaha vylučuje odmenu za výkon funkcie ako takej, nie však kompenzáciu ušlého zárobku.
 
 Odsek 3 odkazuje podrobnosti organizácie a činnosti orgánov na vnútorné predpisy komory a zároveň určuje ich obligatórny obsah. Vnútorné predpisy musia upraviť spôsoby overovania podmienok podľa § 2 ods. 3 [písm. a)], spôsob vedenia registra [písm. b), porov. § 3], podrobnosti o disciplinárnom konaní [písm. c), porov. § 22], podrobnosti o doručovaní rozhodnutí komory [písm. d)] a zásady etiky súkromného veterinárneho lekára [písm. e)], ktorých porušenie je disciplinárnym previnením (§ 21 ods. 1). Vnútorné predpisy môžu zákonnú úpravu len dopĺňať; nemôžu ukladať povinnosti nad rámec zákona ani meniť zákonné lehoty. Pri doručovaní a postupe v konaniach sa popri vnútorných predpisoch subsidiárne uplatnia všeobecné predpisy o správnom konaní (§ 23 ods. 1).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžo/142/2015](https://obcan.justice.sk/content/public/item/fdd8f896-4f1c-48f0-a114-e9abaf050a7a) — 25. 10. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžo-142-2015-8014200449-1.md)
+  > „K otázke zákonnosti zloženia prezídia komory je potrebné uviesť, že ustanovenie § 15 ods. 3 zákona č. 442/2004 Z.z. komore umožňuje riešiť situácie, ktoré zákon neupravuje, avšak za splnenia podmienky, že úprava v internom predpise nebude v rozpore so zákonom.“
+  >
+  > „Odvolací súd zastáva názor, že absencia úpravy inštitútu náhradného člena prezídia v zákone č. 442/2004 Z.z. ešte neodôvodňuje záver o nezákonnosti tejto úpravy vo Volebnom poriadku. V predmetnej veci je potrebné vychádzať z účelu ustanovenia § 15 ods. 3 zákona č. 442/2004 Z.z., ktorým je poskytnúť komore priestor na to, aby si sama upravila otázky týkajúce sa organizácie a volieb jednotlivých orgánov tak, aby bola zachovaná ich funkčnosť.“
 
 ### § 16 — Snem
 
@@ -206,6 +213,11 @@ Odsek 3 obsahuje pravidlá uznášaniaschopnosti. Snem je schopný uznášať sa
 Odsek 4 demonštratívne („najmä“) vymenúva pôsobnosť snemu: určovanie počtu členov orgánov (písm. a), pričom zákon ustanovuje minimum – prezídium aspoň päť, komisie aspoň sedem členov, § 17 ods. 1, § 18 ods. 2, § 19 ods. 2), tajná voľba a odvolávanie prezidenta, viceprezidenta, členov prezídia a komisií na tri roky [písm. b)], schvaľovanie vnútorných predpisov, plánu hospodárenia a výšky ročného príspevku [písm. c) až e)], zrušenie alebo zmena rozhodnutí prezídia [písm. f)], príspevky do podporného fondu [písm. g)], náhrada za stratu času [písm. h)], zriaďovanie, zlučovanie a rozdeľovanie regionálnych komôr [písm. i)] a ďalšie veci, ktoré si snem vyhradí [písm. j)]. Právomoc podľa písm. f) sa nevzťahuje na rozhodnutia prezídia o odvolaní v disciplinárnych veciach, ktoré sú konečné (§ 22 ods. 5).
 
 Na regionálne zhromaždenie sa ustanovenie primerane vzťahuje podľa § 20 ods. 2.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžo/142/2015](https://obcan.justice.sk/content/public/item/fdd8f896-4f1c-48f0-a114-e9abaf050a7a) — 25. 10. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžo-142-2015-8014200449-1.md)
+  > „Podľa názoru odvolacieho súdu úprava inštitútu náhradného člena prezídia vo Volebnom poriadku nevybočuje z rámca vymedzeného zákonom, keďže je zrejmé, že účelom zakotvenia náhradného člena prezídia je zabezpečiť plnenie úloh prezídia, kým nedôjde k riadnemu zvoleniu člena prezídia snemom komory tak, ako to predpokladá § 16 ods. 4 písm. b/ zákona č. 442/2004 Z.z.. Je však potrebné zdôrazniť, že náhradný člen prezídia musí byť snemom riadne zvolený. Pokiaľ táto skutočnosť nie je v konaní bez akýchkoľvek pochybností preukázaná, nemožno prijať ani záver o riadnom zložení prezídia komory.“
 
 ### § 17 — Prezídium
 
@@ -357,6 +369,12 @@ Odsek 3 obsahuje kritériá individualizácie: povaha porušenej povinnosti, sp�
 
 Príklad: Lekár opakovane neplatí členský príspevok [§ 9 ods. 2 písm. e)] a po upozornení ani neuzavrie poistenie zodpovednosti [písm. g)]. Disciplinárny senát vzhľadom na opakovanie a povahu povinnosti, ktorá chráni klientov, môže uložiť pokutu; pri pretrvávajúcom stave aj dočasné vyčiarknutie.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Sžo/54/2016](https://www.nsud.sk/data/att/d09/535897.e2f0fb.pdf) — 25. 10. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Sžo-54-2016.md)
+  > „Ako vyplýva z uvedeného, dňom 1. januára 2009, keď Slovenská republika prijala a zaviedla menu euro, sa peňažné sumy uvedené vo všeobecne záväzných právnych predpisoch v slovenskej mene považujú za peňažné sumy v eurách, a to v prepočte a so zaokrúhlením podľa konverzného kurzu, a teda pokutu určenú v § 21 ods. 2 písm. b) zákona č. 442/2004 Z. z. maximálnou sumou 30 000 Sk je potrebné považovať za pokutu určenú maximálnou sumou 995,80 eur.“
+  *Poznámka:* Text zákona naďalej uvádza hornú hranicu pokuty v slovenských korunách.
+
 ### § 22 — Disciplinárne konanie
 
 **Znenie predpisu:**
@@ -382,3 +400,10 @@ Podľa odseku 4 prezídium napadnuté rozhodnutie potvrdí alebo zruší; zmeni�
 Odsek 5 označuje rozhodnutie komory o disciplinárnom opatrení za konečné – v rámci komory proti nemu niet ďalšieho opravného prostriedku a nemôže ho zmeniť ani snem. Rozhodnutie vykonáva prezídium. Ak uložená pokuta nebola dobrovoľne zaplatená, právoplatné rozhodnutie je exekučným titulom a možno ho vykonať podľa Exekučného poriadku (poznámka [11]). Súdny prieskum disciplinárneho rozhodnutia nie je týmto ustanovením vylúčený; uplatnia sa všeobecné pravidlá správneho súdnictva. Podporne sa na konanie vzťahujú všeobecné predpisy o správnom konaní (§ 23 ods. 1) a vnútorné predpisy komory [§ 15 ods. 3 písm. c)].
 
 Príklad: Predseda dozornej komisie sa 10. marca dozvie zo sťažnosti, že lekár v septembri predchádzajúceho roka ošetroval bez príslušného vybavenia. Návrh musí podať do 10. mája; keďže od porušenia ešte neuplynul rok, objektívna lehota splnená je.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Sžo/39/2014](https://obcan.justice.sk/content/public/item/d6fde808-1f9e-439d-a959-eddc9e7de80b) — 22. 10. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžo-39-2014.md)
+  > „Z dikcie § 22 ods. 1 zákona č. 442/2004 Z. z. vyplýva, že v súvislosti s podaním návrhu na začatie disciplinárneho konania predsedom dozornej komisie zákon rozlišuje subjektívnu a objektívnu premlčaciu lehotu. Subjektívna dvojmesačná lehota začne plynúť odo dňa, keď sa predseda dozornej komisie dozvedel o porušení povinnosti alebo zásad etiky a plynie v rámci jednoročnej objektívnej lehoty, ktorá začína plynúť odo dňa, keď k porušeniu povinnosti skutočne došlo.“
+  >
+  > „Za rozhodnú skutočnosť pre začatie plynutia lehoty na podanie návrhu na začatie disciplinárneho konania nemožno považovať vznik pracovného pomeru, nakoľko ide o trvajúci disciplinárny delikt, preto lehota na podanie návrhu začne plynúť až od okamihu jeho ukončenia.“
