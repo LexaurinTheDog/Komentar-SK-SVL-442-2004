@@ -167,7 +167,7 @@ Odsek 3 odkazuje podrobnosti organizácie a činnosti orgánov na vnútorné pre
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [5Sžo/142/2015](https://obcan.justice.sk/content/public/item/fdd8f896-4f1c-48f0-a114-e9abaf050a7a) — 25. 10. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžo-142-2015-8014200449-1.md)
+- *NS SR* [5Sžo/142/2015](https://obcan.justice.sk/content/public/item/fdd8f896-4f1c-48f0-a114-e9abaf050a7a) — 25. 10. 2016, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Sžo-142-2015-8014200449-1.md)
   > „K otázke zákonnosti zloženia prezídia komory je potrebné uviesť, že ustanovenie § 15 ods. 3 zákona č. 442/2004 Z.z. komore umožňuje riešiť situácie, ktoré zákon neupravuje, avšak za splnenia podmienky, že úprava v internom predpise nebude v rozpore so zákonom.“
   >
   > „Odvolací súd zastáva názor, že absencia úpravy inštitútu náhradného člena prezídia v zákone č. 442/2004 Z.z. ešte neodôvodňuje záver o nezákonnosti tejto úpravy vo Volebnom poriadku. V predmetnej veci je potrebné vychádzať z účelu ustanovenia § 15 ods. 3 zákona č. 442/2004 Z.z., ktorým je poskytnúť komore priestor na to, aby si sama upravila otázky týkajúce sa organizácie a volieb jednotlivých orgánov tak, aby bola zachovaná ich funkčnosť.“
@@ -216,7 +216,7 @@ Na regionálne zhromaždenie sa ustanovenie primerane vzťahuje podľa § 20 ods
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [5Sžo/142/2015](https://obcan.justice.sk/content/public/item/fdd8f896-4f1c-48f0-a114-e9abaf050a7a) — 25. 10. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžo-142-2015-8014200449-1.md)
+- *NS SR* [5Sžo/142/2015](https://obcan.justice.sk/content/public/item/fdd8f896-4f1c-48f0-a114-e9abaf050a7a) — 25. 10. 2016, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Sžo-142-2015-8014200449-1.md)
   > „Podľa názoru odvolacieho súdu úprava inštitútu náhradného člena prezídia vo Volebnom poriadku nevybočuje z rámca vymedzeného zákonom, keďže je zrejmé, že účelom zakotvenia náhradného člena prezídia je zabezpečiť plnenie úloh prezídia, kým nedôjde k riadnemu zvoleniu člena prezídia snemom komory tak, ako to predpokladá § 16 ods. 4 písm. b/ zákona č. 442/2004 Z.z.. Je však potrebné zdôrazniť, že náhradný člen prezídia musí byť snemom riadne zvolený. Pokiaľ táto skutočnosť nie je v konaní bez akýchkoľvek pochybností preukázaná, nemožno prijať ani záver o riadnom zložení prezídia komory.“
 
 ### § 17 — Prezídium
