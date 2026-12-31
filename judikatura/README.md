@@ -7,7 +7,7 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 5 rozhodnutí, 
 | Súd | Sp. zn. | Dátum | Forma | Citované pri | Súbor |
 |---|---|---|---|---|---|
 | NS SR | [2Sžo/54/2016](NS-SR-2Sžo-54-2016.md) | 25. 10. 2018 | rozsudok | § 21 | [NS-SR-2Sžo-54-2016.md](NS-SR-2Sžo-54-2016.md) |
-| NS SR | [5Sžo/142/2015](NS-SR-5Sžo-142-2015-8014200449-1.md) | 25. 10. 2016 | rozsudok | § 15; § 16 | [NS-SR-5Sžo-142-2015-8014200449-1.md](NS-SR-5Sžo-142-2015-8014200449-1.md) |
+| NS SR | [5Sžo/142/2015](NS-SR-5Sžo-142-2015-8014200449-1.md) | 25. 10. 2016 | uznesenie | § 15; § 16 | [NS-SR-5Sžo-142-2015-8014200449-1.md](NS-SR-5Sžo-142-2015-8014200449-1.md) |
 | NS SR | [8Sžo/284/2015](NS-SR-8Sžo-284-2015.md) | 26. 4. 2018 | rozsudok | § 12 | [NS-SR-8Sžo-284-2015.md](NS-SR-8Sžo-284-2015.md) |
 | NS SR | [8Sžo/39/2014](NS-SR-8Sžo-39-2014.md) | 22. 10. 2015 | rozsudok | § 22 | [NS-SR-8Sžo-39-2014.md](NS-SR-8Sžo-39-2014.md) |
 | NSS SR | [2Stk/2/2025](NSS-SR-2Stk-2-2025.md) | 22. 8. 2025 | rozsudok | § 9; § 23 | [NSS-SR-2Stk-2-2025.md](NSS-SR-2Stk-2-2025.md) |
